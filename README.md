@@ -62,7 +62,7 @@ Python • SQL • Pandas • NumPy • Scikit-learn • Jupyter • Tableau
 ## 📫 Get in Touch
 
 Email: lorena.m.terah@gmail.com 
-LinkedIn:
+LinkedIn: www.linkedin.com/in/lorena-terah-63226a2b7
 
 ---
 
